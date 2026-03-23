@@ -1,0 +1,5 @@
+{
+  "name": "Space",
+  "description": "A feature-rich whiteboard application with drawing, text, timers, and more.",
+  "requestFramePermissions": []
+}

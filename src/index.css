@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.2);
+  }
+  
+  .element-bg {
+    background-color: color-mix(in srgb, var(--element-text) 5%, transparent);
+  }
+  
+  .hover-element-bg:hover {
+    background-color: color-mix(in srgb, var(--element-text) 10%, transparent);
+  }
+
+  .markdown-body {
+    overflow-wrap: anywhere;
+  }
+
+  .markdown-body > * + * {
+    margin-top: 0.45em;
+  }
+
+  .markdown-body ul,
+  .markdown-body ol {
+    padding-left: 1.25em;
+  }
+
+  .markdown-body li + li {
+    margin-top: 0.2em;
+  }
+
+  .markdown-body a {
+    color: inherit;
+    text-decoration: underline;
+  }
+
+  .markdown-body code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: color-mix(in srgb, currentColor 8%, transparent);
+    padding: 0.1em 0.35em;
+    border-radius: 0.35em;
+  }
+
+  .markdown-body blockquote {
+    border-left: 2px solid color-mix(in srgb, currentColor 25%, transparent);
+    padding-left: 0.8em;
+    opacity: 0.85;
+  }
+}
